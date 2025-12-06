@@ -1,0 +1,20 @@
+<HTML>
+<HEAD>
+<title>HTML Basic Tag</title>
+</HEAD>
+<p>My First HTML Program</p></br>
+This Heading is in <B>Bold Text</B></br>
+This Heading is in <I>Italic Text</I></br>
+This Heading is in <U>Underline Text</U></br>
+This Heading is in <STRIKE>Strikethrough Text </STRIKE></br><hr>
+Demonstration of super script -10<SUP>th</SUP></br>
+Demonstration of subscript - H<SUB>2</SUB>0</br>
+<Centre>HTML Heading
+<H1>This is heading 1</H1>
+<H2>This is heading 2</H2>
+<H3>This is heading 3</H3>
+<H4>This is heading 4</H4>
+<H5>This is heading 5</H5>
+<H6>This is heading 6</H6></centre>
+<BODY>
+</HTML>
